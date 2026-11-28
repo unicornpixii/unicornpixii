@@ -9,18 +9,19 @@
 
 
 
-  $${\color{#f2c2d4}𝒘𝒉𝒆𝒏ㅤ𝒊\'𝒎ㅤ𝒈𝒐𝒐𝒅,ㅤ𝒊\'𝒎ㅤ𝒗𝒆𝒓𝒚ㅤ𝒈𝒐𝒐𝒅.ㅤ𝒃𝒖𝒕ㅤ𝒘𝒉𝒆𝒏ㅤ𝒊\'𝒎ㅤ𝒃𝒂𝒅,ㅤ𝒊\'𝒎ㅤ𝒃𝒆𝒕𝒕𝒆𝒓. ♡ }$$
+  $${\color{#f2c2d4}iㅤbleedㅤtoㅤdeath,ㅤitㅤdoesn'tㅤmatter. ♡ }$$
   
 
 
-<img width="640" height="348" alt="Hetalia - Finland ❤" src="https://github.com/user-attachments/assets/a668cfc1-a3db-4cd5-9405-77a7f66023c3" />
+<img width="640" height="348" alt="download" src="https://github.com/user-attachments/assets/8f76b062-0284-4d59-aedc-96b9d86bbf75" />
+ 
 
 
 
 i really dont mind interaction n stuff i very much encourage it but im js awkward at first so...bear with me please! but i do love making new friends even though im too scared to talk to anyone else most of the time (i like making myself seem super bold and extroverted n stuff online but im really not irl.,,,) 𝗶 𝗵𝗮𝘃 𝗯𝗮𝘀𝗶𝗰 𝗱𝗻𝗶 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮 (𝗽𝗿𝗼/𝗱𝗮𝗿𝗸𝘀𝗵𝗶𝗽𝗽𝗲𝗿𝘀, 𝘇𝗼𝗼𝗽𝗵𝗶𝗹𝗲𝘀, 𝗽𝗿𝗲𝗱𝘀, 𝗿𝗮𝗰𝗶𝘀𝘁𝘀, 𝗵𝗼𝗺𝗼/𝘁𝗿𝗮𝗻𝘀𝗽𝗵𝗼𝗯𝗲𝘀, 𝗲𝘁𝗰) 𝗮𝗻𝗱 𝗼𝗳𝗰 𝗺𝗼𝗿𝗲
 
 
-# [strawpage !!] under wip!! 𝗶 𝘄𝗶𝗹𝗹 𝗮𝗱𝗱 𝗺𝗼𝗿𝗲 𝘀𝗼𝗰𝗶𝗮𝗹𝘀 𝗵𝗲𝗿𝗲,,,𝗺𝗮𝘆𝗯𝗲ㅤㅤㅤㅤㅤㅤㅤ
+# [strawpage !!] under wip!! 𝗶 𝘄𝗶𝗹𝗹 𝗮𝗱𝗱 𝗺𝗼𝗿𝗲 𝘀𝗼𝗰𝗶𝗮𝗹𝘀 𝗵𝗲𝗿𝗲,,,𝗺𝗮𝘆𝗯𝗲hㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="1136" height="36" alt="divider" src="https://github.com/user-attachments/assets/9f145537-efa6-4667-83b9-b8995a2faa45" />
 
 
@@ -91,6 +92,7 @@ also i only use this 4 ponytown so,,,
 
 
 
-<img width="300" height="300" alt="finland appreciation - the world twinkle, episode 4" src="https://github.com/user-attachments/assets/0ad962e3-70dd-4805-9000-6ea4f8e6e10a" /> <img width="300" height="300" alt="Finland Hetalia Icon ☀️" src="https://github.com/user-attachments/assets/891dba14-808b-4e98-bcd3-4e2d7521a397" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/dddfe72e-eff3-4baf-8d28-aecd3acbfac0" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/865c612f-a8d1-47b9-a564-ccbe7c828607" />
 
 
